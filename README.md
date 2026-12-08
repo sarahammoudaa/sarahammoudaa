@@ -1,4 +1,4 @@
-## Hi, I'm Sara Hammouda!👋
+## Hi, I'm Sara Hamouda!👋
 
 
 - 👩‍🎓 I am a Data Science student passionate about Python, SQL, and AI  
